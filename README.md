@@ -82,8 +82,8 @@ length and keep the element ordering used by the inversion.
 
 ## Training
 
-The L2 configuration uses two autoregressive steps, persistence-anchored delta
-prediction (`predict_delta: true`, `delta_weight: 1`) and a learning rate of 0.0007.
+The L2 configuration uses two autoregressive steps to predict slip-potency fields
+directly (`predict_delta: false`, `delta_weight: 0`) with a learning rate of 0.0007.
 
 For one GPU, run
 

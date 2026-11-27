@@ -32,8 +32,8 @@ multiregion: &multiregion
   rollout_horizon: 2
   target_mode: "next_day"
   target_window: 5
-  predict_delta: !!bool True
-  delta_weight: 1
+  predict_delta: !!bool False
+  delta_weight: 0
   loss_mode: "l2"
   mask_path: "data/high_value_masks.npz"
   mask_boost: 1.0
